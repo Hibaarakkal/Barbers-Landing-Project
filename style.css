@@ -1,7 +1,8 @@
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Roboto:wght@100,300,400,500,700,900&display=swap");
 
 :root {
-  --main-color: #37132d --main-font: "Playfair Display", serif;
+  --main-color: #37132d;
+  --main-font: "Playfair Display", serif;
   --secondary-font: "Roboto", sans-serif;
 }
 
@@ -25,7 +26,7 @@ ul li {
   font-family: var(--secondary-font);
 }
 
-.content-container{
+.content-container {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -33,7 +34,7 @@ ul li {
   height: 80vh;
 }
 
-.header-content{
+.header-content {
   display: flex;
   flex-wrap: wrap;
   flex-direction: column;
@@ -41,29 +42,247 @@ ul li {
   width: 40%;
 }
 
-.header-heading{
+.header-heading {
   font-size: 4rem;
   font-family: var(--main-font);
 }
 
-.header-sub-heading{
+.header-sub-heading {
   width: 70%;
   font-family: var(--secondary-font);
-  color: rgb(82,82,82);
+  color: rgb(82, 82, 82);
   margin: 20px 0;
 }
 
-/*
-.btn {
-  width: 100px;
-  height: 30px;
-  padding: 2px;
-  background-color: #440c0a;
-  color: white;
-  font-size: 10px;
-  cursor: pointer;
+.header-img-container {
+  width: 30%;
+  height: 50vh;
+  position: relative;
 }
-.btn:hover {
-  color: #440c0a;
-  background-color: white;
+
+.img-one {
+  position: absolute;
+  left: 10rem;
+}
+.img-two {
+  position: absolute;
+  left: 3rem;
+  top: 8rem;
+}
+.header-img {
+  height: 300px;
+  width: 200px;
+}
+
+.main-btn {
+  padding: 10px 20px;
+  text-decoration: none;
+  background: var(--main-color);
+  color: #fff;
+  font-family: var(--secondary-font);
+}
+
+.experience {
+  height: 90vh;
+  margin-left: 5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10rem;
+}
+.experience-sub-headings {
+  margin-bottom: 20px;
+}
+.experience-img {
+  background: url("barber3.jpg");
+  background-size: cover;
+  width: 300px;
+  height: 350px;
+  margin-left: 50px;
+}
+
+.gray-heading {
+  color: gray;
+  font-family: var(--main-font);
+}
+.btn-container {
+  margin-top: 30px;
+}
+
+.social-media {
+  margin: 5rem;
+}
+
+.sm-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 10rem;
+}
+
+.follow {
+  padding: 20px;
+  background: var(--main-color);
+  color: #fff;
+  font-family: var(--secondary-font);
+  font-weight: bold;
+  margin-right: 3rem;
+  text-align: center;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-container {
+  width: 70%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.hero-img-container {
+  background: url("barber4.jpg");
+  background-size: cover;
+  background-position: top;
+  width: 300px;
+  height: 400px;
+}
+
+.hero-sub-headings {
+  width: 400px;
+}
+
+.hero-content {
+  margin-left: 6rem;
+}
+
+.sevices {
+  margin-top: 10rem;
+}
+
+.services-g-heading {
+  margin-left: 5rem;
+}
+
+.service-heading {
+  margin-left: 5rem;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 300px;
+  height: 400px;
+  position: relative;
+  box-shadow: 1px 1px 1px 1px rgb(223, 223, 223);
+  margin: 20px;
+}
+
+.card-img {
+  width: 100%;
+  height: 200px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-size: cover;
+  background-position: top;
+}
+
+.img-one {
+  background: url("haircutting.jpg");
+}
+
+.img-two {
+  background: url("brdtr.jpg");
+}
+
+.img-three {
+  background: url("smthshave.jpg");
+}
+
+.card-content {
+  transform: translateY(200px);
+  text-align: center;
+  margin: 10px;
+}
+
+.card-title {
+  font-family: sans-serif;
+  font-weight: normal;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.card-info {
+  font-family: var(--secondary-font);
+  text-align: center;
+  color: rgb(109, 109, 109);
+  margin: 30px 40px;
+}
+
+.footer {
+  background: var(--main-color);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  height: 50vh;
+  margin-top: 10rem;
+}
+
+.footer-card-title {
+  font-family: var(--main-font);
+}
+.footer-card-info {
+  font-family: var(--secondary-font);
+  line-height: 2rem;
+}
+
+@media only screen and (max-width: 600px) {
+  .header-content {
+    align-items: center;
+    text-align: center;
+    width: 70%;
+  }
+  .header-img-container {
+    display: none;
+  }
+  .experience {
+    height: 100vh;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .experience-heading {
+    font-size: 3rem;
+  }
+  .experience-sub-headings {
+    margin: 0 auto;
+  }
+  .btn-container {
+    margin-top: 30px;
+    margin-bottom: 3.5rem;
+  }
+  .follow {
+    display: none;
+  }
+  .sm-container {
+    flex-direction: column;
+  }
+  .list-items {
+    margin: 10px;
+  }
 }
